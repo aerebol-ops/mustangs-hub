@@ -187,7 +187,7 @@ var SESSIONS = [
 {id:"s17",d:"2026-10-26",dow:"Mon",rink:"Stavely",kind:"skate",time:"8:20–9:30 PM",gd:"20261027T022000Z/20261027T033000Z"},
 {id:"s18",d:"2026-11-02",dow:"Mon",rink:"Stavely",kind:"skate",time:"8:20–9:30 PM",gd:"20261103T032000Z/20261103T043000Z"},
 {id:"s19",d:"2026-11-09",dow:"Mon",rink:"Stavely",kind:"skate",time:"8:20–9:30 PM",gd:"20261110T032000Z/20261110T043000Z"},
-{id:"s64",d:"2026-12-11",dow:"Fri",rink:"Lethbridge",kind:"showcase",label:"Dec 11–13",time:"",gd:"20261211/20261214",venue:"Cavendish Farm Centre",map:"Cavendish Farm Centre, 74 Mauretania Rd W, Lethbridge, AB",warn:"Game times are posted: four games, SATURDAY AND SUNDAY ONLY — nothing on Friday so far. Day trips from Okotoks both days, or one night in Lethbridge. Saturday is the Christmas-party-free weekend; the U15–U18 party is the Saturday after (Dec 19, Stavely)."},
+{id:"s64",d:"2026-12-11",dow:"Fri",rink:"Lethbridge",kind:"showcase",label:"Dec 11–13",time:"",gd:"20261211/20261214",venue:"Cavendish Farm Centre",map:"Cavendish Farm Centre, 74 Mauretania Rd W, Lethbridge, AB",warn:"GAME TIMES CHANGED — the league reshuffled this weekend around Dec 1. It now STARTS FRIDAY: two games Friday (3:45 PM and 8:00 PM), one Saturday (3:00 PM), one Sunday (1:15 PM). Friday’s 3:45 puck drop means leaving Okotoks by about 1:00 PM on a school day, and the 8:00 PM game ends around 10:15 PM — a Friday hotel night is worth a look. The U15–U18 Christmas party is the Saturday after (Dec 19, Stavely)."},
 {id:"s14",d:"2026-11-13",dow:"Fri",rink:"Penhold",kind:"showcase",label:"Nov 13–15",time:"",gd:"20261113/20261116",venue:"Penhold Regional Multiplex",map:"Penhold Regional Multiplex, 1 Waskasoo Ave, Penhold, AB",warn:"Game times are posted. FRIDAY STARTS AT 2:15 PM — that means leaving Okotoks by about noon on a school day. Both weekend mornings are 8:00 AM puck drops. U16 is OFF the following weekend, Nov 21–22."},
 {id:"s70",d:"2027-01-15",dow:"Fri",rink:"Smoky Lake",kind:"showcase",label:"Jan 15–17",time:"",gd:"20270115/20270118",venue:"rink TBC",map:"Smoky Lake, AB",warn:"New on the league’s showcase table (Nov 5): 2011 Elite & Gold in Smoky Lake, Jan 15–17. That is roughly 4 h 45 north-east of Okotoks — a hotel weekend. Jesse hasn’t sent it yet; hold bookings until he does."},
 {id:"s71",d:"2027-02-05",dow:"Fri",rink:"Lethbridge",kind:"showcase",label:"Feb 5–7",time:"",gd:"20270205/20270208",venue:"rink TBC",map:"Lethbridge, AB",warn:"New on the league’s showcase table (Nov 5). The table lists BOTH Lethbridge Feb 5–7 and Grande Prairie Feb 12–14 for the 2011 group — in November it listed two weekends and U16 played one. Waiting on Jesse for which (or both)."},
@@ -267,10 +267,10 @@ var GAMES = {
     {d:"Sun Nov 15", t:"8:00 AM",  vs:"North Legacy Warriors",   rink:"Penhold Regional Multiplex"}
   ],
   s64: [
-    {d:"Sat Dec 12", t:"9:15 AM",  vs:"North Legacy Warriors BLACK", rink:"Cavendish Farm Centre — West"},
-    {d:"Sat Dec 12", t:"2:00 PM",  vs:"Riggers HA Grey",         rink:"Cavendish Farm Centre — West"},
-    {d:"Sun Dec 13", t:"8:30 AM",  vs:"Ice Dragons",             rink:"Cavendish Farm Centre — East"},
-    {d:"Sun Dec 13", t:"1:15 PM",  vs:"ES Lions",                rink:"Cavendish Farm Centre — East"}
+    {d:"Fri Dec 11", t:"3:45 PM",  vs:"ES Lions",                rink:"Cavendish Farm Centre — East"},
+    {d:"Fri Dec 11", t:"8:00 PM",  vs:"Ice Dragons",             rink:"Cavendish Farm Centre — West"},
+    {d:"Sat Dec 12", t:"3:00 PM",  vs:"North Legacy Warriors BLACK", rink:"Cavendish Farm Centre — West"},
+    {d:"Sun Dec 13", t:"1:15 PM",  vs:"Stars Hockey AAA Prep",   rink:"Cavendish Farm Centre — East"}
   ]
 };
 var ICS_HTTPS = "https://aerebol-ops.github.io/mustangs-hub/mustangs-u16.ics";
@@ -292,7 +292,8 @@ var SCORE = null;
 var PAY_MONTHS = [
   {key:"2026-09", label:"September", amt:"$1,000", due:"2026-09-01", dueTxt:"Sept 1"},
   {key:"2026-10", label:"October",   amt:"Monthly fee", due:"2026-10-01", dueTxt:"Oct 1", note:"Jesse hasn’t published October’s number — pay the monthly amount on your plan. September was $1,000; his card-link note also lists $800 payments."},
-  {key:"2026-11", label:"November",  amt:"Monthly fee", due:"2026-11-01", dueTxt:"Nov 1", note:"Same as October: no amount published, no invoice coming. Pay the monthly amount on your plan."}
+  {key:"2026-11", label:"November",  amt:"Monthly fee", due:"2026-11-01", dueTxt:"Nov 1", note:"Same as October: no amount published, no invoice coming. Pay the monthly amount on your plan."},
+  {key:"2026-12", label:"December",  amt:"Monthly fee", due:"2026-12-01", dueTxt:"Dec 1", note:"Same again: no amount published, no invoice coming. Pay the monthly amount on your plan."}
 ];
 var RINKS = {
   "Stavely":     {km:65,  time:"45 min", tier:1, venue:"Stavely Arena",             map:"Stavely Arena, 5004 51 Ave, Stavely, AB"},
@@ -705,7 +706,7 @@ renderGlance()+
   '<div class="gt c-road"><span class="gk">&#129365; The long-haul options — on the calendar in red</span>'+
   '<span class="gs"><strong>Wednesdays move to Warner</strong> (7:50–9:00 PM, ~2 h 25 each way) from <strong>Oct 21</strong> (Oct 14 is cancelled: Warner’s ice isn’t ready, and tonight’s one-off Thursday skate in Stavely replaces it) — free Mustangs ice, just a serious drive; holler in the group text if you want to convoy one. '+
   '<strong>Tuesdays in Elkford</strong> (the $ pills) are the separate High Altitude Hockey skills program: 9:30–10:30 PM at Elkford Arena, $25 a session or $260 for all 13 — and 3 h 15 away. '+
-  '<strong>Goalie sessions</strong> (free, Stavely, qualified Calgary instructors): <strong>Next: Wed Nov 25, 6:15 PM, Stavely — skaters who want to shoot or help on the ice are welcome too.</strong> Wednesdays with Ryan Fisher, every other week (started Sept 30, on again Oct 14) <strong>plus Sunday afternoons 3:30–4:45 with the SAGA goaltending team from Calgary: Oct 18, Nov 1, Nov 8, Nov 22, Dec 6.</strong> Goalies, tell Jesse you’re coming so the instructors can plan: <a href="https://forms.gle/wF5vTMUQ9HNnkAnE9" target="_blank" rel="noopener">headcount form &#8599;</a>.</span></div>'+
+  '<strong>Goalie sessions</strong> (free, Stavely, qualified Calgary instructors): <strong>Wednesdays 6:15 PM with Ryan Fisher, every other week</strong> (the last one Jesse announced was Nov 25, with skaters welcome to shoot or help; he hasn’t sent the next date) <strong>plus Sunday afternoons 3:30–4:45 with the SAGA goaltending team from Calgary: Oct 18, Nov 1, Nov 8, Nov 22, Dec 6.</strong> Goalies, tell Jesse you’re coming so the instructors can plan: <a href="https://forms.gle/wF5vTMUQ9HNnkAnE9" target="_blank" rel="noopener">headcount form &#8599;</a>.</span></div>'+
 '</section>'+
 '<section class="sec view" id="v-score"><h2>&#127942; Scoreboard &middot; PHL 2011 Elite</h2><div id="scorewrap"><p class="muted">Loading the league results&hellip;</p></div></section>'+
 '<section class="sec view" id="v-rinks"><h2>Rinks from Okotoks</h2><div class="scroll"><table>'+
