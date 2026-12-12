@@ -1,18 +1,18 @@
 {
- "asOf": "2026-12-11 20:31",
+ "asOf": "2026-12-12 05:26",
  "team": "Mustangs",
  "division": "2011 Elite",
  "record": {
-  "gp": 13,
-  "w": 8,
+  "gp": 14,
+  "w": 9,
   "l": 5,
   "t": 0,
-  "pts": 16,
-  "gf": 79,
+  "pts": 18,
+  "gf": 86,
   "ga": 46
  },
- "streak": "W1",
- "last5": "WLWWL",
+ "streak": "W2",
+ "last5": "WWLWW",
  "rank": 1,
  "teams": 3,
  "standingsSource": "computed",
@@ -24,12 +24,12 @@
  "standings": [
   {
    "team": "Mustangs",
-   "gp": 13,
-   "w": 8,
+   "gp": 14,
+   "w": 9,
    "l": 5,
    "t": 0,
-   "pts": 16,
-   "gf": 79,
+   "pts": 18,
+   "gf": 86,
    "ga": 46
   },
   {
@@ -54,6 +54,17 @@
   }
  ],
  "results": [
+  {
+   "id": "2131157",
+   "date": "2026-12-11",
+   "time": "8:00 PM",
+   "opp": "Ice Dragons",
+   "home": true,
+   "gf": 7,
+   "ga": 0,
+   "res": "W",
+   "venue": "Cavendish Farm Centre West"
+  },
   {
    "id": "2131146",
    "date": "2026-12-11",
@@ -199,14 +210,6 @@
   }
  ],
  "upcoming": [
-  {
-   "id": "2131157",
-   "date": "2026-12-11",
-   "time": "8:00 PM",
-   "opp": "Ice Dragons",
-   "home": true,
-   "venue": "Cavendish Farm Centre West"
-  },
   {
    "id": "2131152",
    "date": "2026-12-12",
