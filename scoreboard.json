@@ -1,59 +1,70 @@
 {
- "asOf": "2026-12-12 05:26",
+ "asOf": "2026-12-12 20:31",
  "team": "Mustangs",
  "division": "2011 Elite",
  "record": {
-  "gp": 14,
-  "w": 9,
+  "gp": 15,
+  "w": 10,
   "l": 5,
   "t": 0,
-  "pts": 18,
-  "gf": 86,
-  "ga": 46
+  "pts": 20,
+  "gf": 95,
+  "ga": 47
  },
- "streak": "W2",
- "last5": "WWLWW",
+ "streak": "W3",
+ "last5": "WWWLW",
  "rank": 1,
  "teams": 3,
  "standingsSource": "computed",
  "divisionTeams": [
   "Mustangs",
-  "Stars Hockey AAA Prep",
-  "ES Lions"
+  "ES Lions",
+  "Stars Hockey AAA Prep"
  ],
  "standings": [
   {
    "team": "Mustangs",
-   "gp": 14,
-   "w": 9,
+   "gp": 15,
+   "w": 10,
    "l": 5,
    "t": 0,
-   "pts": 18,
-   "gf": 86,
-   "ga": 46
-  },
-  {
-   "team": "Stars Hockey AAA Prep",
-   "gp": 13,
-   "w": 6,
-   "l": 7,
-   "t": 0,
-   "pts": 12,
-   "gf": 68,
-   "ga": 71
+   "pts": 20,
+   "gf": 95,
+   "ga": 47
   },
   {
    "team": "ES Lions",
-   "gp": 13,
-   "w": 5,
+   "gp": 15,
+   "w": 7,
    "l": 6,
    "t": 2,
+   "pts": 16,
+   "gf": 72,
+   "ga": 82
+  },
+  {
+   "team": "Stars Hockey AAA Prep",
+   "gp": 14,
+   "w": 6,
+   "l": 8,
+   "t": 0,
    "pts": 12,
-   "gf": 61,
-   "ga": 74
+   "gf": 74,
+   "ga": 78
   }
  ],
  "results": [
+  {
+   "id": "2131152",
+   "date": "2026-12-12",
+   "time": "3:00 PM",
+   "opp": "North Legacy Warriors BLACK",
+   "home": true,
+   "gf": 9,
+   "ga": 1,
+   "res": "W",
+   "venue": "Cavendish Farm Centre West"
+  },
   {
    "id": "2131157",
    "date": "2026-12-11",
@@ -210,14 +221,6 @@
   }
  ],
  "upcoming": [
-  {
-   "id": "2131152",
-   "date": "2026-12-12",
-   "time": "3:00 PM",
-   "opp": "North Legacy Warriors BLACK",
-   "home": true,
-   "venue": "Cavendish Farm Centre West"
-  },
   {
    "id": "2131159",
    "date": "2026-12-13",
