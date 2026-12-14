@@ -1,18 +1,18 @@
 {
- "asOf": "2026-12-12 20:31",
+ "asOf": "2026-12-13 21:43",
  "team": "Mustangs",
  "division": "2011 Elite",
  "record": {
-  "gp": 15,
-  "w": 10,
+  "gp": 16,
+  "w": 11,
   "l": 5,
   "t": 0,
-  "pts": 20,
-  "gf": 95,
-  "ga": 47
+  "pts": 22,
+  "gf": 103,
+  "ga": 50
  },
- "streak": "W3",
- "last5": "WWWLW",
+ "streak": "W4",
+ "last5": "WWWWL",
  "rank": 1,
  "teams": 3,
  "standingsSource": "computed",
@@ -24,36 +24,47 @@
  "standings": [
   {
    "team": "Mustangs",
-   "gp": 15,
-   "w": 10,
+   "gp": 16,
+   "w": 11,
    "l": 5,
    "t": 0,
-   "pts": 20,
-   "gf": 95,
-   "ga": 47
+   "pts": 22,
+   "gf": 103,
+   "ga": 50
   },
   {
    "team": "ES Lions",
-   "gp": 15,
+   "gp": 16,
    "w": 7,
-   "l": 6,
+   "l": 7,
    "t": 2,
    "pts": 16,
-   "gf": 72,
-   "ga": 82
+   "gf": 76,
+   "ga": 90
   },
   {
    "team": "Stars Hockey AAA Prep",
-   "gp": 14,
-   "w": 6,
-   "l": 8,
+   "gp": 16,
+   "w": 7,
+   "l": 9,
    "t": 0,
-   "pts": 12,
-   "gf": 74,
-   "ga": 78
+   "pts": 14,
+   "gf": 83,
+   "ga": 87
   }
  ],
  "results": [
+  {
+   "id": "2131159",
+   "date": "2026-12-13",
+   "time": "1:15 PM",
+   "opp": "Stars Hockey AAA Prep",
+   "home": false,
+   "gf": 8,
+   "ga": 3,
+   "res": "W",
+   "venue": "Cavendish Farm Centre East"
+  },
   {
    "id": "2131152",
    "date": "2026-12-12",
@@ -220,16 +231,7 @@
    "venue": "Three Hills Arena"
   }
  ],
- "upcoming": [
-  {
-   "id": "2131159",
-   "date": "2026-12-13",
-   "time": "1:15 PM",
-   "opp": "Stars Hockey AAA Prep",
-   "home": false,
-   "venue": "Cavendish Farm Centre East"
-  }
- ],
+ "upcoming": [],
  "teamUrl": "https://phl.academy/team/14149/4200/38962/390129/masterschedule",
  "standingsUrl": "https://phl.academy/division/4200/38962/standings"
 }
