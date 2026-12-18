@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-15 20:30",
+ "asOf": "2026-12-18 05:27",
  "team": "Mustangs",
  "division": "2011 Elite",
  "record": {
@@ -24,13 +24,13 @@
  "standings": [
   {
    "team": "ES Lions",
-   "gp": 16,
+   "gp": 15,
    "w": 7,
-   "l": 7,
+   "l": 6,
    "t": 2,
    "pts": 16,
-   "gf": 76,
-   "ga": 90
+   "gf": 72,
+   "ga": 82
   },
   {
    "team": "Stars Hockey AAA Prep",
